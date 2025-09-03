@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Random Dice Roller</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Random Dice Roller 🎲</h1>
+
+    <section class="card">
+      <div class="controls row">
+        <label>
+          Dice:
+          <select id="sides">
+            <option value="4">d4</option>
+            <option value="6" selected>d6</option>
+            <option value="8">d8</option>
+            <option value="10">d10</option>
+            <option value="12">d12</option>
+            <option value="20">d20</option>
+            <option value="100">d100</option>
+          </select>
+        </label>
+
+        <label>
+          Count:
+          <input id="count" type="number" min="1" max="20" value="1" />
+        </label>
+
+        <button id="roll">Roll</button>
+        <button id="clear">Clear</button>
+      </div>
+
+      <div id="results" class="results" aria-live="polite">
+        <p class="hint">Results will appear here.</p>
+      </div>
+
+      <div class="history">
+        <h3>History</h3>
+        <ol id="historyList"></ol>
+      </div>
+    </section>
+
+    <footer>
+      <small>Built with ❤️ • DevOps: Docker • Terraform • GitHub Actions</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
